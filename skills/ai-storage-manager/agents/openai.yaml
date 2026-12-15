@@ -1,0 +1,4 @@
+interface:
+  display_name: "AI 存储管家"
+  short_description: "检查 Windows 上 AI 软件的磁盘占用，安全迁移缓存并支持回滚"
+  default_prompt: "用 $ai-storage-manager 只读扫描 C 盘的 AI 工具，列出适合迁到 D 盘的目录和风险。"
